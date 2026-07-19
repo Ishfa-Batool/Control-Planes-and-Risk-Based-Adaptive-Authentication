@@ -1,0 +1,6 @@
+{
+  "name": "Task Manager with 2FA",
+  "description": "A minimal university project demonstrating a task management system with roles (Manager/Employee), dynamic task assignment, security audit logging, and 2FA authentication.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
